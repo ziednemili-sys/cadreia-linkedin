@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+h1 { font-size: 54px; }
+.haut { padding: 40px 72px 32px; }
+.liste { gap: 20px; }
+.element { padding: 24px 34px; }
+.element h2 { font-size: 32px; }
+.element p { font-size: 24px; line-height: 1.42; }
+.element .date { float: right; font-size: 19px; font-weight: 700; color: var(--texte-doux); letter-spacing: 1px; }
+.reglages { display: flex; gap: 16px; margin: 12px 0 12px; }
+.reglage { flex: 1; background: var(--fond); border-radius: 12px; padding: 12px 18px; }
+.reglage .avant { font-size: 19px; color: var(--texte-doux); line-height: 1.3; }
+.reglage .apres { font-family: "Source Serif 4", serif; font-size: 28px; color: var(--marine); font-weight: 700; line-height: 1.2; margin-top: 4px; }
+.reglage .apres em { font-style: normal; color: var(--or); }
+.reflexe { background: var(--marine); color: #fff; border-radius: 14px; padding: 22px 34px; }
+.reflexe .etiquette { font-size: 20px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--or); }
+.reflexe p { font-size: 24px; line-height: 1.38; color: var(--sur-marine); margin-top: 6px; }
+</style></head><body>
+<div class="haut">
+  <div class="surtitre">L'actu IA · semaine du 30 novembre</div>
+  <h1>Ce qui a changé<br>cette semaine, <em>pour vous</em>.</h1>
+  <div class="sous-titre">L'IA s'installe dans vos outils, parfois sans que vous l'ayez demandé</div>
+</div>
+<div class="contenu">
+  <div class="liste">
+    <div class="element"><div class="date">9 décembre</div><div class="etiquette">Microsoft</div><h2>Claude activé par défaut dans Microsoft 365 Copilot.</h2>
+      <div class="reglages">
+        <div class="reglage"><div class="avant">Si l'administrateur n'a fait aucun choix</div><div class="apres"><em>→</em> ouvert à tous</div></div>
+        <div class="reglage"><div class="avant">S'il a choisi « aucun utilisateur »</div><div class="apres"><em>→</em> rien ne change</div></div>
+      </div>
+      <p>Concerne les entreprises de l'Union européenne. Traitement encore hors de la frontière de données de l'UE ; Microsoft prévoit de l'y intégrer d'ici fin 2026. <span class="pour-vous">Pour vous : demandez s'il est validé pour vos documents sensibles.</span></p></div>
+    <div class="element"><div class="date">2 décembre</div><div class="etiquette">Salesforce et OpenAI</div><h2>ChatGPT travaille dans Salesforce.</h2><p>En bêta : revoir les affaires à risque, préparer un rendez-vous client, rédiger une relance, préparer un devis à faire approuver. Les droits Salesforce de chacun s'appliquent. <span class="pour-vous">Pour vous : relisez avant toute mise à jour du CRM.</span></p></div>
+    <div class="reflexe"><div class="etiquette">Le réflexe commun</div><p>Une IA présente dans vos outils n'est pas forcément validée pour tous vos documents. Vérifiez ce que votre entreprise autorise.</p></div>
+  </div>
+</div>
+<div class="sources">Sources : Microsoft Learn · blog Microsoft Copilot · Salesforce · notes de version OpenAI</div>
+<!--PIED-->
+</body></html>
