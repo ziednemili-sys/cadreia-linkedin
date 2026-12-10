@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+.prompt { font-size: 24px; line-height: 1.42; padding: 28px 40px; }
+.prompt .entete { font-size: 19px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--or); margin-bottom: 14px; }
+.prompt p { margin-bottom: 13px; }
+.prompt p:last-child { margin-bottom: 0; }
+.prompt ol { list-style: none; margin: 0 0 10px 0; }
+.prompt ol li { padding-left: 38px; position: relative; margin-bottom: 4px; }
+.prompt ol li::before { content: counter(list-item); position: absolute; left: 0; top: 3px; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--or); color: var(--or); font-size: 15px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.prompt .final { border-top: 1px solid rgba(201,154,62,.45); padding-top: 10px; }
+.contenu { padding-top: 44px; }
+.duel { margin-top: 28px; }
+.colonne { padding: 26px 30px 18px; }
+.colonne h2 { font-size: 27px; margin-bottom: 10px; }
+.colonne li { font-size: 23px; margin-bottom: 10px; }
+.colonne.sombre h2 { color: var(--or); }
+</style></head><body>
+<div class="haut">
+  <div class="surtitre">Prompt à copier</div>
+  <h1>Vos notes de réunion,<br>en <em>compte rendu actionnable</em></h1>
+  <div class="sous-titre">Décisions, actions et points ouverts, sans rien inventer</div>
+</div>
+<div class="contenu">
+  <div class="prompt">
+    <div class="entete">À copier, puis adapter les parties en or</div>
+    <p>Je suis <b>[cheffe de projet]</b>. Voici mes notes brutes de la réunion <b>[comité de pilotage du 10 décembre]</b>, avec <b>[les participants et leur rôle]</b> : <b>[vos notes]</b>.</p>
+    <p>Rédige le compte rendu en quatre parties :</p>
+    <ol>
+      <li>Les décisions prises, une phrase chacune.</li>
+      <li>Les actions : qui, quoi, pour quand.</li>
+      <li>Les points restés ouverts, et qui doit trancher.</li>
+      <li>Un résumé de trois lignes pour les absents.</li>
+    </ol>
+    <p>Distingue ce qui a été décidé de ce qui a seulement été évoqué. N'invente rien : si un responsable ou une date manque, écris « à préciser ».</p>
+    <p class="final">Puis liste les passages de mes notes que tu as eu du mal à interpréter.</p>
+  </div>
+  <div class="duel">
+    <div class="colonne"><h2>L'IA met en forme</h2><ul><li>Les décisions</li><li>Le tableau des actions</li><li>Le résumé pour les absents</li></ul></div>
+    <div class="colonne sombre"><h2>Vous vérifiez</h2><ul><li>Qui s'est engagé à quoi</li><li>Chaque échéance</li><li>Ce qui ne doit pas circuler</li></ul></div>
+  </div>
+</div>
+<!--PIED-->
+</body></html>
