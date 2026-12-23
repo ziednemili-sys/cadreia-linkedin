@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+.haut { padding: 46px 72px 38px; }
+h1 { font-size: 64px; }
+.sous-titre { margin-top: 14px; }
+.contenu { padding-top: 26px; }
+.entetes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 12px; }
+.entetes div { font-size: 20px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--texte-doux); padding-left: 4px; }
+.entetes div + div { color: var(--or); }
+.lignes { display: flex; flex-direction: column; gap: 14px; }
+.ligne { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.erreur { background: var(--carte); border: 2px solid var(--trait); border-radius: 14px; padding: 20px 22px; display: flex; align-items: center; gap: 16px; }
+.erreur .num { flex: none; width: 44px; height: 44px; font-size: 23px; }
+.erreur h2 { font-size: 27px; font-weight: 800; line-height: 1.2; }
+.correction { background: var(--marine); border-radius: 14px; padding: 18px 24px; display: flex; align-items: center; }
+.correction p { font-size: 22px; line-height: 1.36; color: #E8ECF5; }
+.correction b { color: var(--or); font-weight: 700; }
+.astuce { margin-top: 22px; background: var(--carte); border: 2px solid var(--trait); border-left: 8px solid var(--or); border-radius: 14px; padding: 18px 28px; }
+.astuce .etiquette { font-size: 19px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--or); }
+.astuce p { font-size: 23px; line-height: 1.38; margin-top: 6px; color: var(--marine); font-weight: 600; }
+</style></head><body>
+<div class="haut">
+  <div class="surtitre">Fiche pratique</div>
+  <h1>6 erreurs qui <em>ruinent</em><br>une demande à l'IA</h1>
+  <div class="sous-titre">Et la correction qui change la réponse</div>
+</div>
+<div class="contenu">
+  <div class="entetes"><div>L'erreur</div><div>La correction</div></div>
+  <div class="lignes">
+    <div class="ligne"><div class="erreur"><div class="num">1</div><h2>La demande en une ligne</h2></div><div class="correction"><p>Donnez la situation, l'enjeu et ce que <b>votre interlocuteur</b> sait déjà.</p></div></div>
+    <div class="ligne"><div class="erreur"><div class="num">2</div><h2>Aucun lecteur précisé</h2></div><div class="correction"><p>Dites pour qui : <b>un comité pressé</b>, un client, une équipe de terrain.</p></div></div>
+    <div class="ligne"><div class="erreur"><div class="num">3</div><h2>Aucun format imposé</h2></div><div class="correction"><p>Fixez longueur, structure et ton : <b>«&nbsp;10&nbsp;lignes, 3&nbsp;points, ton cordial&nbsp;»</b>.</p></div></div>
+    <div class="ligne"><div class="erreur"><div class="num">4</div><h2>Des faits laissés à deviner</h2></div><div class="correction"><p>Fournissez la matière : <b>vos notes</b>, vos chiffres, le document de référence.</p></div></div>
+    <div class="ligne"><div class="erreur"><div class="num">5</div><h2>Tout demander d'un coup</h2></div><div class="correction"><p>Découpez : <b>d'abord le plan</b>, puis chaque partie, une à une.</p></div></div>
+    <div class="ligne"><div class="erreur"><div class="num">6</div><h2>Aucune place pour «&nbsp;je ne sais pas&nbsp;»</h2></div><div class="correction"><p>Écrivez : <b>«&nbsp;Si une information manque, indique “non précisé”&nbsp;»</b>.</p></div></div>
+  </div>
+  <div class="astuce"><div class="etiquette">Le réflexe</div><p>Écrivez comme pour un collègue brillant qui ne connaît pas votre dossier.</p></div>
+</div>
+<!--PIED-->
+</body></html>
