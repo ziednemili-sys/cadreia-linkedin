@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+.prompt { font-size: 24px; line-height: 1.42; padding: 28px 40px; }
+.prompt .entete { font-size: 19px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--or); margin-bottom: 14px; }
+.prompt p { margin-bottom: 13px; }
+.prompt p:last-child { margin-bottom: 0; }
+.prompt ol { list-style: none; margin: 0 0 10px 0; }
+.prompt ol li { padding-left: 38px; position: relative; margin-bottom: 4px; }
+.prompt ol li::before { content: counter(list-item); position: absolute; left: 0; top: 3px; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--or); color: var(--or); font-size: 15px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.prompt .final { border-top: 1px solid rgba(201,154,62,.45); padding-top: 10px; }
+.contenu { padding-top: 44px; }
+.duel { margin-top: 28px; }
+.colonne { padding: 26px 30px 18px; }
+.colonne h2 { font-size: 27px; margin-bottom: 10px; }
+.colonne li { font-size: 23px; margin-bottom: 10px; }
+.colonne.sombre h2 { color: var(--or); }
+</style></head><body>
+<div class="haut">
+  <div class="surtitre">Prompt à copier</div>
+  <h1>Vos dossiers en vrac,<br>en <em>trois priorités pour janvier</em></h1>
+  <div class="sous-titre">Choisir, renoncer, et savoir par quoi commencer</div>
+</div>
+<div class="contenu">
+  <div class="prompt">
+    <div class="entete">À copier, puis adapter les parties en or</div>
+    <p>Je suis <b>[responsable d'un service de 8 personnes]</b>. Mes objectifs pour l'année : <b>[vos objectifs]</b>. Mes dossiers en cours : <b>[la liste, avec échéances]</b>. Mes contraintes : <b>[budget, effectifs, dates imposées]</b>.</p>
+    <p>Aide-moi à préparer janvier :</p>
+    <ol>
+      <li>Propose trois priorités, chacune reliée à un objectif.</li>
+      <li>Dis ce que je pourrais reporter, et le risque.</li>
+      <li>Donne la première action de chaque priorité.</li>
+      <li>Liste ce que je dois faire trancher par <b>[mon N+1]</b>.</li>
+    </ol>
+    <p>Appuie-toi uniquement sur ces informations. S'il en manque une pour choisir, pose-moi la question.</p>
+    <p class="final">Puis dis-moi quelle priorité te semble la plus fragile, et pourquoi.</p>
+  </div>
+  <div class="duel">
+    <div class="colonne"><h2>L'IA met à plat</h2><ul><li>Les dossiers et leurs liens</li><li>Les options de report</li><li>Les premières actions</li></ul></div>
+    <div class="colonne sombre"><h2>Vous arbitrez</h2><ul><li>Ce qui compte vraiment</li><li>Ce que vous abandonnez</li><li>Ce que vous annoncez</li></ul></div>
+  </div>
+</div>
+<!--PIED-->
+</body></html>
